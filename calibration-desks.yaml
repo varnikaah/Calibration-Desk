@@ -25,11 +25,7 @@ custom-fields:
     argument-name: start-model-connect
     type: CheckBox
     required: false
-    default-value: "False"
-
-  - name: Vehicle
-    argument-name: vehicle
-  
+    default-value: "False"  
 
   - name: Vehicle Hidden
     argument-name: vehicle_hidden
