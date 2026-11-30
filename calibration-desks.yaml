@@ -27,8 +27,8 @@ custom-fields:
     required: false
     default-value: "False"  
 
-  - name: Vehicle Hidden
-    argument-name: vehicle_hidden
+  - name: Vehicle Hidden-new
+    argument-name: vehicle_hidden-new
     type: ComboBox
     required: true
     values:
